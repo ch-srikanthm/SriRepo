@@ -1,0 +1,42 @@
+GIT:
+
+Steps:
+1. Create Organization
+2. Create Repo
+3. Create Team
+4. Add team members
+5. Provide access to the team members
+
+
+https://github.com/ch-srikanthm -----> Organization name
+
+https://github.com/ch-srikanthm/SriRepo.git------> Https Repo URL (Public)
+
+git@github.com:ch-srikanthm/SriRepo.git-------> SSH Repo URL (Public)
+
+https://github.com/ch-srikanthm/SriRepo2.git------> Https Repo URL (Private)
+
+git@github.com:ch-srikanthm/SriRepo2.git -------> SSH Repo URL(Private)
+
+
+GIT Commands:
+
+git init -->
+**********************************************************************************************************
+(Untracked files)				(Tracked files)
+Red Colour				(Green Files)
+Working Area 				Staging Area				Local Repo
+-------------------			---------------				-------------
+git status					git add					git commit -m "initial commit"
+						git add.
+						git add*
+						git add*.java
+
+
+
+
+
+
+
+
+
