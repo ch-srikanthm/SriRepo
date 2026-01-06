@@ -25,9 +25,10 @@ git init -->
 **********************************************************************************************************
 (Untracked files)				(Tracked files)
 Red Colour				(Green Files)
-Working Area 				Staging Area				Local Repo
--------------------			---------------				-------------
-git status					git add					git commit -m "initial commit"
+Working Area 				Staging Area				Local Repo						Remote Repo
+-------------------			---------------				-------------						________________
+
+git status					git add					git commit -m "initial commit"			git push
 						git add.
 						git add*
 						git add*.java
